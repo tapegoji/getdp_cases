@@ -1,0 +1,13 @@
+# GetDP output files
+*.res
+*.pre
+
+# Post-processing results
+results_pos/
+*.pos
+
+# Data output files
+*.dat
+
+# Log files
+*.log
